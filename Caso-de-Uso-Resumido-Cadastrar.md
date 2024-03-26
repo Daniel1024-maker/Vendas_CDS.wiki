@@ -1,0 +1,1 @@
+Se o usuário escolher a opção de cadastrar ele ira para uma página onde terá que preencher as informações sobre o CD e a quantidade que se tem do mesmo depois disso ele sairá da página.
