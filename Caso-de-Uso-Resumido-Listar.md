@@ -1,1 +1,1 @@
-a`\n`b
+Se o usuário escolher a opção de listar será mostrado uma tela onde listará todos os gêneros cadastrados e ele escolherá um deles. Depois aparecerá utra tela onde terá todos os CDs com o gênero escolhido.
