@@ -1,0 +1,7 @@
+|Categorias | Exemplos|
+|----------+--------|
+|Colocar produtos | Cadastrar |
+|Ver produtos | Listar |
+|Baixa no produto |Pagar, Alugar, Vender|
+|Atores | Caixa, Funcionário|
+|||
