@@ -1,7 +1,6 @@
 |Categorias | Exemplos|
 |----------+--------|
-|Colocar produtos | Cadastrar |
-|Ver produtos | Listar |
+|CadastrarCD | codigo: 000000; nome: Primeira Fila; gênero: MPB e brega; cantor: Roberto Carlos; data de lançamentos: 30/10/2015|
+|Listar | 000000, Primeira Fila, MPB e brega, Roberto Carlos, 30/10/2015|
 |Baixa no produto |Pagar, Alugar, Vender|
-|Atores | Caixa, Funcionário|
-|||
+|Atores | Registradora, Funcionário, Cliente|
