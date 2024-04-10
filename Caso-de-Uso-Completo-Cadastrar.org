@@ -17,3 +17,4 @@ Fluxo Principal
 Fluxo de Exceção: falha ao colocar os dados
 1. Ao terminar de colocar os dados o sistema não consegue se conectar e levar os dados
 2. O sistema avisa e encerra o caso de uso
+Fluxo Altrnativo
