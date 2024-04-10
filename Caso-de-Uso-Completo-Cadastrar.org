@@ -11,10 +11,13 @@ Precondições: Funcionário estar logado no sistema
 Fluxo Principal
 1. Funcionário acessa a opção de cadastrar através do sistema.
 2. O sistema apresenta uma tela para o funcionário escolher se é para ré estoque ou novo produto
-3. O funcionário escolhe um novo produto
+3. O funcionário escolhe a opção de novo produto
 4. O funcionário coloca os dados do novo CD
 5. O sistema informa o id do novo produto e encerra o caso de uso
-Fluxo de Exceção: falha ao colocar os dados
+Fluxo de Exceção:(4) falha ao colocar os dados
 1. Ao terminar de colocar os dados o sistema não consegue se conectar e levar os dados
 2. O sistema avisa e encerra o caso de uso
-Fluxo Altrnativo
+Fluxo Alternativo:(2) Funcionário escolhe re estoque
+1. O sistema apresenta uma página para colocar o id ou nome do produto e a quantidade que esta entrando
+2. O funcionário informa um deles e sua quantidade
+3. O sistema responde o resultado ad operação e encerra o caso de uso
