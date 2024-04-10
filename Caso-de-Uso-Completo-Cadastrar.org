@@ -1,0 +1,19 @@
+*Cadastra Um CD*
+
+Sumário: Funcionário usa o sistema para cadastrar um novo CD
+
+Ator Primário: Funcionário
+
+Ator Secundário: Sistema
+
+Precondições: Funcionário estar logado no sistema
+ 
+Fluxo Principal
+1. Funcionário acessa a opção de cadastrar através do sistema.
+2. O sistema apresenta uma tela para o funcionário escolher se é para ré estoque ou novo produto
+3. O funcionário escolhe um novo produto
+4. O funcionário coloca os dados do novo CD
+5. O sistema informa o id do novo produto e encerra o caso de uso
+Fluxo de Exceção: falha ao colocar os dados
+1. Ao terminar de colocar os dados o sistema não consegue se conectar e levar os dados
+2. O sistema avisa e encerra o caso de uso
