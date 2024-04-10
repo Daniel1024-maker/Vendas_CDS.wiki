@@ -1,4 +1,4 @@
-**Alugar CD(s)**
+**Aluga um CD(s)**
 
 Sumário: Funcionário usa o sistema para alugar CD(s)
 
